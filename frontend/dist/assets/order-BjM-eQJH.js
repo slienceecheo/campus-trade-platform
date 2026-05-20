@@ -1,0 +1,1 @@
+import{r as e}from"./request-CiPsbNKx.js";function c(r){return e.post("/order/create",{goodsId:r})}function a(r){return e.put(`/order/${r}/confirm`)}function u(r){return e.put(`/order/${r}/cancel`)}function s(r,t,n){return e.get("/order/my",{params:{role:r,page:t,size:n}})}export{a,u as b,c,s as g};

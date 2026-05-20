@@ -1,0 +1,14 @@
+node_modules/
+target/
+*.class
+*.jar
+*.war
+*.log
+data/
+uploads/
+.idea/
+.vscode/
+*.iml
+.env.local
+*.DS_Store
+Thumbs.db

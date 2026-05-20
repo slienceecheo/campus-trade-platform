@@ -1,0 +1,1 @@
+import{r as a}from"./request-CiPsbNKx.js";function n(t){return a.post("/evaluation/submit",t)}function r(){return a.get("/evaluation/my")}function u(t){return a.get(`/evaluation/order/${t}`)}export{r as a,u as g,n as s};

@@ -1,0 +1,1 @@
+import{r}from"./request-CiPsbNKx.js";import"./index-B1Ug0PSN.js";function p(t){return r.post("/report/create",t)}function u(t=1,e=10){return r.get("/report/list",{params:{page:t,size:e}})}function i(t){return r.get(`/report/${t}`)}function a(t,e){return r.put(`/report/${t}/handle`,e)}export{i as getReportDetailAPI,u as getReportsAPI,a as handleReportAPI,p as submitReportAPI};
